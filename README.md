@@ -1,3 +1,1 @@
-exp 1 ost lab
-
-connecting git to github
+Open source technology first lab 
